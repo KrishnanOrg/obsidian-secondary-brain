@@ -1,0 +1,12 @@
+{
+  "autoSaveInterval": 10,
+  "autoPullOnBoot": true,
+  "autoPullInterval": 0,
+  "differentIntervalCommitAndPush": false,
+  "pullBeforePush": true,
+  "syncMethod": "merge",
+  "autoCommitMessage": "vault backup: {{date}}",
+  "commitMessage": "vault backup: {{date}}",
+  "disablePopupsForNoChanges": true,
+  "showStatusBar": true
+}
